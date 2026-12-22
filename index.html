@@ -1,101 +1,142 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FARHAN HERE 444</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FARHAN HERE 444 | Premium Hub</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;padding:20px 14px;
- background:radial-gradient(circle at top,#292044,#090910 65%);
- color:white;font-family:Arial,sans-serif;
+ margin:0;padding:20px;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:linear-gradient(145deg,#090019,#18052f,#050510);
+ min-height:100vh;
 }
 .header{
  text-align:center;padding:22px 10px;
- border:1px solid #d7ae4e;border-radius:20px;
- background:linear-gradient(135deg,#29202e,#111);
- box-shadow:0 0 20px #b68a3940;
+ border:1px solid #a855f7;border-radius:18px;
+ background:linear-gradient(120deg,#28104d,#111);
+ box-shadow:0 0 20px #7928ca55;
 }
-.logo{font-size:35px}
-h1{color:#f4ca62;margin:8px 0;font-size:25px}
-.subtitle{color:#bbb;font-size:12px;letter-spacing:2px}
+.header h1{color:#ffd700;margin:0;font-size:25px}
+.header p{color:#c8b5e8;margin:9px 0 0}
+h2{text-align:center;color:#ffd700;margin:25px 0 15px}
 .grid{
- display:grid;grid-template-columns:1fr 1fr;
- gap:12px;margin-top:22px;
+ display:grid;grid-template-columns:1fr 1fr;gap:12px;
 }
-.btn{
- min-height:100px;border:1px solid #ffffff25;
- border-radius:16px;color:white;
- font-size:14px;font-weight:bold;
- padding:12px 5px;cursor:pointer;
- box-shadow:0 5px 12px #0008;
+button{
+ border:1px solid #a855f7;border-radius:13px;
+ padding:17px 8px;color:white;font-weight:bold;
+ font-size:14px;background:linear-gradient(135deg,#38106a,#17102e);
+ cursor:pointer;min-height:65px;
 }
-.btn span{display:block;font-size:27px;margin-bottom:9px}
-.red{background:linear-gradient(135deg,#e44d59,#842b42)}
-.blue{background:linear-gradient(135deg,#318edb,#203d86)}
-.orange{background:linear-gradient(135deg,#f17a32,#963c20)}
-.green{background:linear-gradient(135deg,#30bd79,#146442)}
-.purple{background:linear-gradient(135deg,#a35be0,#522a8b)}
-.cyan{background:linear-gradient(135deg,#26b8c5,#176176)}
-.gold{background:linear-gradient(135deg,#d8a63e,#79531c)}
-.rank{background:linear-gradient(135deg,#e28d35,#854719)}
-.main{
- width:100%;margin-top:14px;padding:17px;
- border:1px solid #ffe08b;border-radius:15px;
- background:linear-gradient(90deg,#9c7025,#e3bd5b,#9c7025);
- color:#160f08;font-weight:bold;font-size:16px;
-}
-#result{
- margin-top:18px;padding:18px;
- border:1px solid #c69c43;border-radius:15px;
- background:#191722;text-align:center;
- display:none;
-}
-.footer{text-align:center;color:#b8a16d;font-size:11px;margin-top:25px}
 button:active{transform:scale(.97)}
+button:hover{border-color:#ffd700}
+#page{
+ display:none;margin-top:20px;padding:20px;
+ border:1px solid #a855f7;border-radius:16px;
+ background:#160b2b;
+}
+#page h2{margin-top:5px}
+.content{
+ background:#24143d;border-radius:12px;
+ padding:15px;margin:12px 0;
+ color:#eee;line-height:1.6;
+}
+.back{width:100%;background:linear-gradient(90deg,#a855f7,#5b21b6)}
+.footer{text-align:center;color:#9584b0;font-size:12px;margin-top:25px}
 </style>
 </head>
 <body>
 
 <div class="header">
- <div class="logo">👑</div>
- <h1>FARHAN HERE 444</h1>
- <div class="subtitle">🎮 FREE FIRE PREMIUM HUB</div>
+ <h1>👑 FARHAN HERE 444 🔥</h1>
+ <p>FREE FIRE PREMIUM HUB</p>
 </div>
 
-<div class="grid">
- <button class="btn red" onclick="show('SENSITIVITY')"><span>🎯</span>SENSITIVITY</button>
- <button class="btn blue" onclick="show('HUD SETTINGS')"><span>🕹️</span>HUD SETTINGS</button>
- <button class="btn orange" onclick="show('CHARACTER COMBOS')"><span>🔥</span>CHARACTER COMBOS</button>
- <button class="btn green" onclick="show('PET COMBOS')"><span>🐾</span>PET COMBOS</button>
- <button class="btn purple" onclick="show('EVENTS & REWARDS')"><span>💎</span>EVENTS & REWARDS</button>
- <button class="btn cyan" onclick="show('LATEST UPDATES')"><span>📢</span>LATEST UPDATES</button>
- <button class="btn gold" onclick="show('WEAPON GUIDE')"><span>🔫</span>WEAPON GUIDE</button>
- <button class="btn rank" onclick="show('RANK PUSH')"><span>🏆</span>RANK PUSH</button>
- <button class="btn blue" onclick="show('CHANNELS')"><span>📺</span>CHANNELS</button>
- <button class="btn green" onclick="show('SUPPORT')"><span>🛠️</span>SUPPORT</button>
+<div id="home">
+ <h2>⚡ MAIN MENU ⚡</h2>
+ <div class="grid">
+  <button onclick="openPage('🎯 SENSITIVITY')">🎯 SENSITIVITY</button>
+  <button onclick="openPage('🕹️ HUD SETTINGS')">🕹️ HUD SETTINGS</button>
+  <button onclick="openPage('🔥 CHARACTER COMBOS')">🔥 CHARACTER COMBOS</button>
+  <button onclick="openPage('🐾 PET COMBOS')">🐾 PET COMBOS</button>
+  <button onclick="openPage('💎 EVENTS & REWARDS')">💎 EVENTS & REWARDS</button>
+  <button onclick="openPage('📢 LATEST UPDATES')">📢 LATEST UPDATES</button>
+  <button onclick="openPage('🔫 WEAPON GUIDE')">🔫 WEAPON GUIDE</button>
+  <button onclick="openPage('🏆 RANK PUSH')">🏆 RANK PUSH</button>
+  <button onclick="openPage('📺 CHANNELS')">📺 CHANNELS</button>
+  <button onclick="openPage('🛠️ SUPPORT')">🛠️ SUPPORT</button>
+ </div>
 </div>
 
-<button class="main" onclick="show('MAIN MENU')">🏠 MAIN MENU</button>
+<div id="page">
+ <h2 id="pageTitle"></h2>
+ <div id="pageContent"></div>
+ <button class="back" onclick="goHome()">🏠 BACK TO MAIN MENU</button>
+</div>
 
-<div id="result"></div>
-
-<div class="footer">⚡ POWERED BY FARHAN HERE 444 ⚡</div>
+<div class="footer">
+ © 2026 FARHAN HERE 444 | PREMIUM GAMING HUB
+</div>
 
 <script>
-const tg = window.Telegram.WebApp;
-tg.ready();
-tg.expand();
+const contents = {
+"🎯 SENSITIVITY": `
+<div class="content">🎯 <b>Sensitivity Settings</b><br>
+Choose a category to view its settings.</div>
+<div class="content">General — Add your tested setting here.</div>
+<div class="content">Red Dot — Add your tested setting here.</div>
+<div class="content">2X Scope — Add your tested setting here.</div>
+<div class="content">4X Scope — Add your tested setting here.</div>
+<div class="content">Sniper Scope — Add your tested setting here.</div>
+<div class="content">Free Look — Add your tested setting here.</div>`,
+"🕹️ HUD SETTINGS": `
+<div class="content">🕹️ HUD SETTINGS<br>
+Your control layout and button placement guide will appear here.</div>`,
+"🔥 CHARACTER COMBOS": `
+<div class="content">🔥 CHARACTER COMBOS<br>
+Character combinations and their gameplay roles will appear here.</div>`,
+"🐾 PET COMBOS": `
+<div class="content">🐾 PET COMBOS<br>
+Pet combinations and ability information will appear here.</div>`,
+"💎 EVENTS & REWARDS": `
+<div class="content">💎 EVENTS & REWARDS<br>
+Official event information and reward updates will appear here.</div>`,
+"📢 LATEST UPDATES": `
+<div class="content">📢 LATEST UPDATES<br>
+Latest game news and update information will appear here.</div>`,
+"🔫 WEAPON GUIDE": `
+<div class="content">🔫 WEAPON GUIDE<br>
+Weapon details and gameplay tips will appear here.</div>`,
+"🏆 RANK PUSH": `
+<div class="content">🏆 RANK PUSH<br>
+Rank push tips and gameplay strategies will appear here.</div>`,
+"📺 CHANNELS": `
+<div class="content">📺 CHANNELS<br>
+Official channel links will appear here.</div>`,
+"🛠️ SUPPORT": `
+<div class="content">🛠️ SUPPORT<br>
+For help, contact the official bot administrator.</div>`
+};
 
-function show(name){
- const box=document.getElementById('result');
- box.style.display='block';
- box.innerHTML='<h2>👑 '+name+'</h2><p>Welcome to FARHAN HERE 444!</p><p>⚡ Content coming soon.</p>';
- tg.HapticFeedback.impactOccurred('light');
+function openPage(name){
+ document.getElementById("home").style.display="none";
+ document.getElementById("page").style.display="block";
+ document.getElementById("pageTitle").textContent=name;
+ document.getElementById("pageContent").innerHTML=contents[name] || "Content unavailable.";
+ window.scrollTo(0,0);
 }
+function goHome(){
+ document.getElementById("page").style.display="none";
+ document.getElementById("home").style.display="block";
+ window.scrollTo(0,0);
+}
+const tg=window.Telegram?.WebApp;
+if(tg){tg.ready();tg.expand();}
 </script>
 </body>
 </html>
