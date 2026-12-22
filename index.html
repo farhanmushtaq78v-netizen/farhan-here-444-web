@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FARHAN HERE 444</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:20px 14px;
+ background:radial-gradient(circle at top,#292044,#090910 65%);
+ color:white;font-family:Arial,sans-serif;
+}
+.header{
+ text-align:center;padding:22px 10px;
+ border:1px solid #d7ae4e;border-radius:20px;
+ background:linear-gradient(135deg,#29202e,#111);
+ box-shadow:0 0 20px #b68a3940;
+}
+.logo{font-size:35px}
+h1{color:#f4ca62;margin:8px 0;font-size:25px}
+.subtitle{color:#bbb;font-size:12px;letter-spacing:2px}
+.grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;margin-top:22px;
+}
+.btn{
+ min-height:100px;border:1px solid #ffffff25;
+ border-radius:16px;color:white;
+ font-size:14px;font-weight:bold;
+ padding:12px 5px;cursor:pointer;
+ box-shadow:0 5px 12px #0008;
+}
+.btn span{display:block;font-size:27px;margin-bottom:9px}
+.red{background:linear-gradient(135deg,#e44d59,#842b42)}
+.blue{background:linear-gradient(135deg,#318edb,#203d86)}
+.orange{background:linear-gradient(135deg,#f17a32,#963c20)}
+.green{background:linear-gradient(135deg,#30bd79,#146442)}
+.purple{background:linear-gradient(135deg,#a35be0,#522a8b)}
+.cyan{background:linear-gradient(135deg,#26b8c5,#176176)}
+.gold{background:linear-gradient(135deg,#d8a63e,#79531c)}
+.rank{background:linear-gradient(135deg,#e28d35,#854719)}
+.main{
+ width:100%;margin-top:14px;padding:17px;
+ border:1px solid #ffe08b;border-radius:15px;
+ background:linear-gradient(90deg,#9c7025,#e3bd5b,#9c7025);
+ color:#160f08;font-weight:bold;font-size:16px;
+}
+#result{
+ margin-top:18px;padding:18px;
+ border:1px solid #c69c43;border-radius:15px;
+ background:#191722;text-align:center;
+ display:none;
+}
+.footer{text-align:center;color:#b8a16d;font-size:11px;margin-top:25px}
+button:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+
+<div class="header">
+ <div class="logo">👑</div>
+ <h1>FARHAN HERE 444</h1>
+ <div class="subtitle">🎮 FREE FIRE PREMIUM HUB</div>
+</div>
+
+<div class="grid">
+ <button class="btn red" onclick="show('SENSITIVITY')"><span>🎯</span>SENSITIVITY</button>
+ <button class="btn blue" onclick="show('HUD SETTINGS')"><span>🕹️</span>HUD SETTINGS</button>
+ <button class="btn orange" onclick="show('CHARACTER COMBOS')"><span>🔥</span>CHARACTER COMBOS</button>
+ <button class="btn green" onclick="show('PET COMBOS')"><span>🐾</span>PET COMBOS</button>
+ <button class="btn purple" onclick="show('EVENTS & REWARDS')"><span>💎</span>EVENTS & REWARDS</button>
+ <button class="btn cyan" onclick="show('LATEST UPDATES')"><span>📢</span>LATEST UPDATES</button>
+ <button class="btn gold" onclick="show('WEAPON GUIDE')"><span>🔫</span>WEAPON GUIDE</button>
+ <button class="btn rank" onclick="show('RANK PUSH')"><span>🏆</span>RANK PUSH</button>
+ <button class="btn blue" onclick="show('CHANNELS')"><span>📺</span>CHANNELS</button>
+ <button class="btn green" onclick="show('SUPPORT')"><span>🛠️</span>SUPPORT</button>
+</div>
+
+<button class="main" onclick="show('MAIN MENU')">🏠 MAIN MENU</button>
+
+<div id="result"></div>
+
+<div class="footer">⚡ POWERED BY FARHAN HERE 444 ⚡</div>
+
+<script>
+const tg = window.Telegram.WebApp;
+tg.ready();
+tg.expand();
+
+function show(name){
+ const box=document.getElementById('result');
+ box.style.display='block';
+ box.innerHTML='<h2>👑 '+name+'</h2><p>Welcome to FARHAN HERE 444!</p><p>⚡ Content coming soon.</p>';
+ tg.HapticFeedback.impactOccurred('light');
+}
+</script>
+</body>
+</html>
+
